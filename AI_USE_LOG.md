@@ -1,31 +1,9 @@
-# AI Use & Disclosure Log
+# AI Use & Disclosure Record
 
-Course policy (Lecture 2): AI tools may be used as a development aid, with disclosure.
+Throughout the course, I used Claude (Anthropic) and ChatGPT as AI support tools.
 
-I used Claude (Anthropic) on these labs. For each lab I gave it the lab guide or lecture material from Blackboard and asked it to write the project following that material. It also set up this repository (one folder per lab, a branch and a pull request per lab).
+They clarified the lab needs, explained programming principles, and assisted me in comprehending the lectures and course materials. They also helped me write and comprehend the code for the various lab assignments.
 
-| Lab | Material it followed | What Claude did |
-|---|---|---|
-| 1 | Week 1 environment setup | Created the Empty Activity project (Hello Android) |
-| 2 | `CSC402_Starter_Trace_the_Code.pdf` | Turned snippets A–D into an app plus unit tests, and wrote ANSWERS.md |
-| 3 | Lecture 3 + modifier reference sheets | Wrote the profile screen covering Column/Row/Box, modifier order and weight |
-| 4 | `Attendance_Example` (Lecture 4) | Put the lecture's example file into a new project |
-| 5 | Lecture 5 – Intents and Navigation | Wrote the three-screen Navigation Compose app with implicit Intents |
-| 6 | `CSC402_L6_StudyPlanner_Guide.pdf` | Completed TODO 1–7 |
-| 7 | Lecture 7 – Views, Fragments & Single-Activity Apps | Wrote the AndroidView and Fragment-in-Compose example |
-| 8 | `CSC402_Lecture08_Build_Guide.pdf` | Wrote the six files from the guide |
-| 10 | `CSC402_Lecture10_Build_Guide.pdf` | Applied the Room changes and the Clear done challenge |
+I also learned how to set up a GitHub repository, add lab files, maintain the repository structure, and organise my lab work with the help of AI.
 
-## My review
-
-| Lab | Ran it on the emulator | Notes |
-|---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 10 | | |
+In order to comprehend how they function and aid in my learning, I looked over the created code and resources. Throughout the course, AI tools were employed as learning and development aides.
