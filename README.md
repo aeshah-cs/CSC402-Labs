@@ -15,6 +15,7 @@ All my lab work for CSC 402 in one repository. Each lab is a separate Android St
 | 7 | Views/Fragments & single-Activity apps | [`Lab07_ViewsInterop`](Lab07_ViewsInterop) | `AndroidView` and a Fragment inside Compose |
 | 8 | State management & side effects | [`Lab08_TodayScreen`](Lab08_TodayScreen) | Today screen with StateFlow and LaunchedEffect |
 | 10 | Saving data with Room | [`Lab10_RoomDatabase`](Lab10_RoomDatabase) | Today screen saved in a Room database |
+| 12 | Broadcast receivers & WorkManager | [`Lab12_Notifications`](Lab12_Notifications) | Focus banner and daily reminder notification |
 
 ## How to open a lab
 
